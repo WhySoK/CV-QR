@@ -1,0 +1,20 @@
+{
+  "FLN-015": {
+    "name": "Фланец D15",
+    "diameter_mm": 15.0,
+    "mass_kg": 0.50,
+    "program_index": 1
+  },
+  "FLN-080": {
+    "name": "Фланец D80",
+    "diameter_mm": 80.0,
+    "mass_kg": 2.15,
+    "program_index": 2
+  },
+  "FLN-156": {
+    "name": "Фланец D156",
+    "diameter_mm": 156.0,
+    "mass_kg": 6.71,
+    "program_index": 3
+  }
+}
